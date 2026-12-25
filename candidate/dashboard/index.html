@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Manage your candidate profile and applications.">
+  <title>Candidate workspace | Dashmize Careers</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://carrers.dashmize.in/candidate/dashboard/">
+  <meta property="og:title" content="Candidate workspace | Dashmize Careers">
+  <meta property="og:description" content="Manage your candidate profile and applications.">
+  <meta property="og:url" content="https://carrers.dashmize.in/candidate/dashboard/">
+  <meta property="og:image" content="https://carrers.dashmize.in/assets/images/hero.webp">
+  
+  <link rel="icon" id="site-favicon" type="image/webp" href="/assets/images/logo.webp">
+
+  <!-- DASHMIZE CAREERS V4 | Generated static shell; modular styles and scripts.
+       Deploy public/ only. The API is same-origin; see BACKEND_API.md. -->
+
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/public-theme.css">
+  <link rel="stylesheet" href="/assets/css/workspace.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <link rel="stylesheet" href="/assets/css/auth.css">
+</head>
+
+<body data-static-route="candidate" class="auth-page">
+  <a href="#main-content" class="skip-link" id="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container topbar">
+      <a href="/" class="brand" aria-label="Dashmize Careers home">
+        <span class="brand-mark"><img data-brand-logo alt="" src="/assets/images/logo.webp"></span>
+        <span class="brand-text"><span class="brand-name">Dashmize</span><span class="brand-unit">Careers</span></span>
+      </a>
+      <div class="top-actions">
+        <a href="https://dashmize.in" class="top-link" target="_blank" rel="noopener noreferrer">Visit Dashmize <span aria-hidden="true">↗</span></a>
+        <a href="/candidate-help/" class="top-link">Help</a>
+        <a id="candidate-link" href="/candidate/sign-in/" class="btn btn-secondary">Candidate sign in</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation">☰</button>
+      </div>
+    </div>
+    <nav class="main-nav" id="navigation" aria-label="Main navigation">
+      <div class="container nav-inner">
+        <ul class="nav-links">
+          <li><a href="/" data-nav="home">Home</a></li>
+          <li><a href="/explore-opportunities/" data-nav="jobs">Explore opportunities</a></li>
+          <li><a href="/students-and-graduates/" data-nav="students">Students &amp; graduates</a></li>
+          <li><a href="/work-with-us/" data-nav="life">Work with us</a></li>
+          <li><a href="/our-teams/" data-nav="teams">Our teams</a></li>
+          <li><a href="/how-we-hire/" data-nav="hiring">How we hire</a></li>
+          <li><a href="/programs/" data-nav="programs">Programs</a></li>
+          <li><a href="/about-dashmize/" data-nav="about">About us</a></li>
+        </ul>
+        <a href="/candidate/dashboard/saved/" class="nav-right" id="saved-nav"><span aria-hidden="true">♡</span> Saved roles <span id="saved-count">0</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Public content is pre-rendered for crawlers and non-JavaScript visitors. -->
+  <main id="main-content" tabindex="-1"><section class="auth-shell"><div class="container">
+ <div class="breadcrumb" aria-label="Breadcrumb"><a href="/">Careers home</a><span aria-hidden="true">/</span><span aria-current="page">Candidate sign in</span></div>
+ <div class="auth-grid">
+  <aside class="auth-side">
+   <div class="auth-portrait"><img src="/assets/images/auth.webp" alt="Confident professional holding a laptop on a white studio background" fetchpriority="high" decoding="async"></div>
+   <div class="auth-visual-copy"><h2>Your next chapter <em>starts here.</em></h2><p>Manage your applications, career profile and recruitment updates in one place.</p></div>
+  </aside>
+  <div class="auth-form">
+   <div class="auth-kicker"><span></span>DASHMIZE CAREERS</div>
+   <h1 id="auth-title">Candidate sign in</h1><p class="auth-intro" id="auth-intro">Welcome back. Sign in to your candidate account.</p>
+   <section id="signin-panel" >
+    <form method="post" id="auth-form" data-mode="signin" data-role="candidate" data-next="#candidate">
+      <div class="field"><label for="auth-email">Email address <span class="required-mark" aria-hidden="true">*</span></label><input id="auth-email" name="email" type="email" value="" placeholder="name@example.com" required autocomplete="email"></div>
+      <div class="field"><label for="auth-password">Password <span class="required-mark" aria-hidden="true">*</span></label><div class="password-wrap"><input id="auth-password" type="password" name="password" autocomplete="current-password" required minlength="8" placeholder="Enter your password"><button type="button" data-password-toggle="auth-password" aria-label="Show password" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button></div></div>
+      <div class="auth-footer"><a href="/candidate/sign-in/?mode=reset">Forgot password?</a></div>
+      <div class="form-error" role="alert" data-form-error hidden></div><button class="btn btn-primary btn-block" type="submit">Sign in <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+    </form>
+    <div class="create-line">New to Dashmize Careers? <button class="link-button" type="button" data-toggle-register="open" aria-controls="registration-panel" aria-expanded="false">Create account</button></div>
+    
+   </section>
+   <section id="registration-panel" hidden>
+    <form method="post" id="register-form" data-next="#candidate">
+      <div class="field"><label for="reg-name">Full name <span class="required-mark" aria-hidden="true">*</span></label><input id="reg-name" name="name" type="text" value="" placeholder="Enter your full name" required maxlength="120" autocomplete="name"></div>
+      <div class="field"><label for="reg-email">Email address <span class="required-mark" aria-hidden="true">*</span></label><input id="reg-email" name="email" type="email" value="" placeholder="name@example.com" required autocomplete="email"></div>
+      <div class="auth-password-grid"><div class="field"><label for="reg-password">Create password <span class="required-mark" aria-hidden="true">*</span></label><div class="password-wrap"><input id="reg-password" type="password" name="password" autocomplete="new-password" required minlength="8" placeholder="8+ characters"><button type="button" data-password-toggle="reg-password" aria-label="Show password" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button></div></div><div class="field"><label for="reg-confirm">Confirm password <span class="required-mark" aria-hidden="true">*</span></label><div class="password-wrap"><input id="reg-confirm" type="password" name="confirm" autocomplete="new-password" required minlength="8" placeholder="Repeat password"><button type="button" data-password-toggle="reg-confirm" aria-label="Show password" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button></div></div></div>
+      <label class="field-check"><input type="checkbox" name="consentAccepted" required><span>I agree to the <a href="/privacy/">candidate information notice</a>. <span class="required-mark" aria-hidden="true">*</span></span></label>
+      <div class="form-error" role="alert" data-form-error hidden></div><button class="btn btn-primary btn-block auth-register-submit" type="submit">Create account <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+    </form>
+    <div class="create-line">Already have an account? <button class="link-button" type="button" data-toggle-register="close" aria-controls="signin-panel">Sign in</button></div>
+   </section>
+   <div class="auth-helper"><a href="/candidate-help/">Need help?</a><a href="/privacy/">Candidate privacy</a></div>
+  </div>
+ </div>
+ </div></section></main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div>
+        <a href="/" class="brand" aria-label="Dashmize Careers home">
+          <span class="brand-mark"><img data-brand-logo alt="" src="/assets/images/logo.webp"></span>
+          <span class="brand-text"><span class="brand-name">Dashmize</span><span class="brand-unit">Careers</span></span>
+        </a>
+        <p>Building accessible AI, finance and business management technology for a more connected future.</p>
+      </div>
+      <div>
+        <h3>Explore careers</h3>
+        <div class="footer-links">
+          <a href="/explore-opportunities/">Search roles</a><a href="/our-teams/">Explore teams</a><a href="/students-and-graduates/">Early careers</a><a href="/how-we-hire/">How we hire</a>
+        </div>
+      </div>
+      <div>
+        <h3>Dashmize</h3>
+        <div class="footer-links">
+          <a href="/about-dashmize/">About Dashmize</a><a href="/work-with-us/">Work with us</a><a href="/programs/">Career programs</a><a href="https://dashmize.in" target="_blank" rel="noopener">Company website ↗</a><a href="https://reg.dashmize.in" target="_blank" rel="noopener">Regulatory ↗</a><a href="https://hotel.dashmize.in" target="_blank" rel="noopener">Hotel ERP ↗</a>
+        </div>
+      </div>
+      <div>
+        <h3>Candidate support</h3>
+        <div class="footer-links">
+          <a href="/candidate/sign-in/">Candidate sign in</a><a href="/candidate/dashboard/saved/">Saved roles</a><a href="/candidate-help/">Frequently asked questions</a><a href="/privacy/">Candidate privacy</a><a href="/recruitment/signin/">Recruiter access</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Dashmize. All rights reserved.</span>
+      <div class="footer-bottom-links"><a href="/privacy/">Privacy notice</a><a href="/candidate-help/">Candidate help</a><span>India · English</span></div>
+    </div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite" id="toast"></div>
+  <noscript><div class="container notice">JavaScript is required for job search, bookmarks, candidate accounts and recruitment administration; public information remains available.</div></noscript>
+
+  <!-- Embedded image assets in the standalone review. The deployment package uses local assets. -->
+  <script type="application/json" id="embedded-assets">{"logo":"/assets/images/logo.webp","hero":"/assets/images/hero.webp","culture":"/assets/images/culture.webp","auth":"/assets/images/auth.webp"}</script>
+
+  <script defer src="/assets/js/core/config.js"></script>
+  <script defer src="/assets/js/core/api.js"></script>
+  <script defer src="/assets/js/core/ui.js"></script>
+  <script defer src="/assets/js/public/company-content.js"></script>
+  <script defer src="/assets/js/public/home.js"></script>
+  <script defer src="/assets/js/public/about.js"></script>
+  <script defer src="/assets/js/public/programs.js"></script>
+  <script defer src="/assets/js/public/jobs.js"></script>
+  <script defer src="/assets/js/public/teams.js"></script>
+  <script defer src="/assets/js/public/culture.js"></script>
+  <script defer src="/assets/js/public/students.js"></script>
+  <script defer src="/assets/js/public/hiring.js"></script>
+  <script defer src="/assets/js/public/support.js"></script>
+  <script defer src="/assets/js/workspace/shared.js"></script>
+  <script defer src="/assets/js/auth/sign-in.js"></script>
+  <script defer src="/assets/js/candidate/profile-progress.js"></script>
+  <script defer src="/assets/js/candidate/notification-list.js"></script>
+  <script defer src="/assets/js/candidate/application-table.js"></script>
+  <script defer src="/assets/js/candidate/overview.js"></script>
+  <script defer src="/assets/js/candidate/profile.js"></script>
+  <script defer src="/assets/js/candidate/documents.js"></script>
+  <script defer src="/assets/js/candidate/applications.js"></script>
+  <script defer src="/assets/js/candidate/saved.js"></script>
+  <script defer src="/assets/js/candidate/notifications.js"></script>
+  <script defer src="/assets/js/candidate/settings.js"></script>
+  <script defer src="/assets/js/candidate/routes.js"></script>
+  <script defer src="/assets/js/candidate/apply.js"></script>
+  <script defer src="/assets/js/admin/shared.js"></script>
+  <script defer src="/assets/js/admin/overview.js"></script>
+  <script defer src="/assets/js/admin/jobs.js"></script>
+  <script defer src="/assets/js/admin/job-editor.js"></script>
+  <script defer src="/assets/js/admin/applications.js"></script>
+  <script defer src="/assets/js/admin/review-application.js"></script>
+  <script defer src="/assets/js/admin/candidates.js"></script>
+  <script defer src="/assets/js/admin/reports.js"></script>
+  <script defer src="/assets/js/admin/activity.js"></script>
+  <script defer src="/assets/js/admin/routes.js"></script>
+  <script defer src="/assets/js/app/router.js"></script>
+  <script defer src="/assets/js/app/actions.js"></script>
+  <script defer src="/assets/js/app/events.js"></script>
+</body>
+</html>

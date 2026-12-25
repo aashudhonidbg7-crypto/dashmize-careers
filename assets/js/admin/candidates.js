@@ -1,0 +1,14 @@
+"use strict";
+/* admin / candidates module. */
+function adminCandidates(params){
+ const q=(params.get("q")||"").toLowerCase(),people=MODEL.admin.candidates.filter(c=>!q||[c.name,c.email,c.headline,c.skills].join(" ").toLowerCase().includes(q));
+ return wsHead("Candidate directory","Search candidate profiles, résumés and application history.")+
+ `<section class="ws-panel flush">${panelHead("Candidate profiles",people.length+" candidate records")}<form id="admin-candidates-filter" class="ws-controls"><input type="search" name="q" aria-label="Search candidates" placeholder="Search candidate, skill or email" value="${escape(params.get("q")||"")}"><button class="btn btn-secondary" type="submit">Search</button><a href="${adminLink("candidates")}" class="text-link">Clear</a></form>${people.length?'<div class="ws-table-wrap"><table class="ws-table"><thead><tr><th>Candidate</th><th>Headline</th><th>Location</th><th>Applications</th><th></th></tr></thead><tbody>'+people.map(c=>`<tr><td><a class="table-primary" href="${adminLink("candidate",{id:c.id})}">${escape(c.name)}</a><small>${escape(c.email)}</small></td><td>${escape(c.headline||"—")}</td><td>${escape(c.location||"—")}</td><td>${pool().filter(a=>a.candidateId===c.id).length}</td><td><a class="text-link" href="${adminLink("candidate",{id:c.id})}">View profile ${icon("chevron")}</a></td></tr>`).join("")+'</tbody></table></div>':emptyWorkspace("No matching candidates","Try a different search.",adminLink("candidates"),"Clear search")}</section>`;
+}
+function adminCandidate(params){
+ const c=getCandidate(params.get("id"));if(!c)return emptyWorkspace("Candidate not found","Return to the directory.",adminLink("candidates"),"Candidate directory");
+ return wsHead("Candidate profile",c.name+" · "+c.id,adminLink("candidates"),"Candidate directory")+
+ `<div class="ws-grid"><div class="ws-stack"><section class="ws-panel"><div class="ws-account-banner"><span class="avatar">${escape(initialOf(c.name))}</span><div><h2>${escape(c.name)}</h2><p>${escape(c.headline||"")}</p></div></div>
+ <dl class="ws-info-grid">${[["Email",c.email],["Phone",c.phone],["Location",c.location],["Experience",c.experience],["Employer",c.company],["Qualification",c.education],["Institution",c.institution],["Preferences",c.preferences]].map(([l,v])=>'<div><dt>'+l+'</dt><dd>'+escape(v||"—")+'</dd></div>').join("")}</dl><hr class="separator"><h3>Professional summary</h3><p class="subtle">${escape(c.summary||"—")}</p><h3>Skills</h3><div class="ws-badge-list">${String(c.skills||"").split(",").filter(Boolean).map(s=>'<span class="ws-skill">'+escape(s.trim())+'</span>').join("")}</div></section>
+ <section class="ws-panel flush">${panelHead("Applications")}${adminApplicationsTable(pool().filter(a=>a.candidateId===c.id))}</section></div><section class="ws-panel">${panelHead("Résumés & documents")}${documentRows(c.documents)}</section></div>`;
+}

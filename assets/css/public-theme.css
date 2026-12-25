@@ -1,0 +1,44 @@
+/* =====================================================================
+   10. VERSION 3: PUBLIC THEME REFINEMENTS + RECRUITMENT WORKSPACES
+   Design tokens, shell, components, forms, responsive layouts.
+   ===================================================================== */
+:root { --brand-navy:#092849; --brand-blue:#0863ce; --brand-yellow:#edb72c; --app-ink:#192b3b; --app-muted:#647181; --app-line:#e4e9ee; --app-bg:#f7f9fc; --app-radius:8px; }
+.hero-layout { grid-template-columns:.92fr 1.08fr; gap:36px; }
+.hero-art { min-height:0; aspect-ratio:1.5; display:grid;place-items:center; }
+.hero-art img { height:100%;width:100%;object-fit:contain; }
+.hero-copy h1 { max-width:610px; }
+.hero-copy .eyebrow { display:flex;align-items:center;gap:9px; }
+.hero-copy .eyebrow:before { content:"";height:2px;width:27px;background:var(--brand-yellow);display:inline-block; }
+.hero-actions .btn-primary { box-shadow:none; }
+.site-footer { background:#2c3036; color:#f4f6f8; border:0; }
+.site-footer .footer-top {padding:36px 0 31px;}
+.site-footer .brand-name {color:white;}
+.site-footer .brand-unit {color:#c9d9ef;}
+.site-footer .brand-mark {background:white;border-radius:6px;}
+.site-footer h3 {color:#fff;}
+.site-footer .footer-top p,.site-footer .footer-links a,.site-footer .footer-bottom,.site-footer .footer-bottom-links a {color:#cbd2da;}
+.site-footer .footer-links a:hover,.site-footer .footer-bottom-links a:hover {color:white;}
+.site-footer .footer-bottom {border-top:1px solid #4a5058;}
+.auth-page .site-footer {background:#fff;color:var(--muted);border-top:1px solid var(--line);}
+.auth-page .footer-bottom,.auth-page .footer-bottom-links a {color:var(--muted);}
+.auth-shell {padding:26px 0 45px;}
+.auth-grid {max-width:990px;grid-template-columns:1.07fr .93fr;gap:52px;align-items:center;}
+.auth-side {padding:8px 0 0;}
+.auth-side img {height:320px;object-fit:contain;}
+.auth-side h2 {font-family:Lora,Georgia,serif;font-size:30px;line-height:1.3;margin:10px auto 9px;}
+.auth-side p {font-size:14px;max-width:365px;}
+.auth-form {padding:28px 30px;border-radius:8px;box-shadow:0 4px 22px #1b365608;}
+.auth-form h1 {font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:27px;font-weight:700;letter-spacing:-.035em;margin:0 0 8px;}
+.auth-form .auth-intro {font-size:13px;color:var(--muted);margin-bottom:22px;}
+.auth-form .field {margin-bottom:15px!important;}
+.auth-form .auth-divider {border-top:1px solid var(--app-line);margin:18px 0 15px;}
+.auth-form .create-line {display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--app-muted);margin:14px 0 0;}
+.auth-form .link-button {border:0;background:transparent;color:var(--brand-blue);font-weight:700;font-size:13px;padding:2px;cursor:pointer;}
+.auth-form .auth-expansion {border-top:1px solid var(--app-line);padding-top:18px;margin-top:16px;}
+.auth-form .auth-expansion h2 {font-family:Inter,Arial,sans-serif;font-size:19px;font-weight:700;margin-bottom:12px;}
+.auth-form .auth-footer {margin-top:0;}
+.auth-form .auth-helper {display:flex;justify-content:space-between;font-size:12px;gap:10px;margin-top:16px;color:var(--muted);}
+.form-error {min-height:0;color:#a62a2a;font-size:13px;background:#fff2f2;border:1px solid #f1cccc;border-radius:4px;padding:9px 11px;margin:10px 0;}
+.form-success {color:#17734d;font-size:13px;background:#f1faf4;border:1px solid #cce9d9;border-radius:4px;padding:10px 12px;margin:10px 0;}
+.form-error[hidden],.form-success[hidden] {display:none!important;}
+
