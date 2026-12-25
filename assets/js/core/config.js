@@ -4,9 +4,11 @@
 const ASSETS = JSON.parse(document.getElementById("embedded-assets").textContent);
 const CONFIG = Object.freeze({
   company: "Dashmize",
-  intendedDomain: "carrers.dashmize.in",
+  intendedDomain: "careers.dashmize.in",
   apiBase: "/api/careers",
-  logo: ASSETS.logo,
+  logo: ASSETS.logo, // Existing compact browser favicon.
+  wordmark: ASSETS.wordmark,
+  wordmarkDark: ASSETS.wordmarkDark,
   heroImage: ASSETS.hero,
   cultureImage: ASSETS.culture,
   authImage: ASSETS.auth

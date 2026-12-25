@@ -102,11 +102,10 @@
     .site-header { background: #fff; position: relative; z-index: 20; border-bottom: 1px solid var(--line); }
     .topbar { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
     .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); flex-shrink: 0; }
-    .brand-mark { display: block; position: relative; width: 47px; height: 44px; overflow: hidden; }
-    .brand-mark img { position: absolute; width: 77px; max-width: none; height: auto; left: -15px; top: -3px; }
-    .brand-text { display: grid; gap: 1px; line-height: 1.03; }
-    .brand-name { font-size: 23px; font-weight: 700; letter-spacing: -.045em; }
-    .brand-unit { font-family: var(--display); font-size: 15px; color: var(--blue-dark); font-style: italic; letter-spacing: .03em; }
+    /* Approved wordmark; CSS crops the source image's white margins without altering it. */
+    .brand-wordmark { display: block; position: relative; width: 136px; height: 30px; overflow: hidden; flex-shrink: 0; }
+    .brand-wordmark img { position: absolute; width: 180px; max-width: none; height: auto; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+    .brand-wordmark-dark img { width: 224px; }
     .top-actions { display: flex; align-items: center; gap: 25px; font-size: 14px; }
     .top-actions .btn { min-height: 40px; }
     .top-link { display: inline-flex; gap: 6px; align-items: center; color: var(--muted); }
@@ -324,10 +323,9 @@
     @media (max-width: 500px) {
       .container { width: calc(100% - 30px); }
       .brand { gap: 7px; }
-      .brand-mark { width: 39px; height: 40px; }
-      .brand-mark img { width: 67px; left: -13px; top: -1px; }
-      .brand-name { font-size: 23px; }
-      .brand-unit { font-size: 15px; }
+      .brand-wordmark { width: 120px; height: 27px; }
+      .brand-wordmark img { width: 158px; }
+      .brand-wordmark-dark img { width: 206px; }
       .top-actions .btn { font-size: 12px; padding-inline: 11px; }
       .hero-copy .lead { font-size: 16px; }
       .hero-art { height: auto; min-height: 0; }
@@ -389,7 +387,6 @@
     .auth-alt { display:flex; align-items:center; justify-content:center; gap:8px; flex-wrap:wrap; font-size:12px; margin-top:7px; }
     .auth-alt .demo-link { font-size:12px; }
     .auth-shell .breadcrumb { max-width:960px; margin:0 auto 15px; }
-    .brand-unit { font-style:italic; }
     @media(max-width:1050px) { .nav-links a { padding-inline:9px; font-size:12px; } .pathways { grid-template-columns:repeat(3,minmax(0,1fr)); } }
     @media(max-width:800px) {
       .intro-grid { grid-template-columns:1fr; gap:10px; } .product-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
@@ -406,3 +403,12 @@
       .auth-page .top-link { font-size:12px; }
     }
 
+
+/* Compact screens: keep both the wordmark and existing action buttons visible. */
+@media (max-width: 380px) {
+  .site-header .topbar { gap: 10px; }
+  .site-header .top-actions { gap: 6px; }
+  .site-header .top-actions .btn { padding-inline: 7px; }
+  .site-header .brand-wordmark { width: 108px; height: 25px; }
+  .site-header .brand-wordmark img { width: 142px; }
+}

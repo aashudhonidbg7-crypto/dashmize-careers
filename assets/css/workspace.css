@@ -10,10 +10,8 @@
 .workspace p {line-height:1.65;}
 .workspace-sidebar {display:flex;flex-direction:column;position:sticky;top:0;height:100vh;min-height:550px;border-right:1px solid var(--app-line);padding:22px 13px 14px;background:#fff;}
 .ws-brand {padding:0 8px 23px;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--app-line);margin-bottom:20px;}
-.ws-brand .brand-mark {width:40px;height:40px;}
-.ws-brand .brand-mark img {width:66px;left:-13px;top:0;}
-.ws-brand .brand-name {font-size:21px;}
-.ws-brand .brand-unit {font-size:12px;letter-spacing:.02em;}
+.ws-brand .brand-wordmark {width:126px;height:28px;}
+.ws-brand .brand-wordmark img {width:166px;}
 .ws-nav-label {margin:0 12px 8px;font-size:10px;text-transform:uppercase;letter-spacing:.11em;color:#8190a0;font-weight:700;}
 .ws-nav {display:flex;flex-direction:column;gap:3px;}
 .ws-nav a {display:flex;gap:11px;align-items:center;color:#526173;font-size:13px;padding:11px 10px;border-radius:5px;min-height:43px;border-left:3px solid transparent;font-weight:400;}

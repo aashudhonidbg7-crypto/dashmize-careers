@@ -12,9 +12,8 @@
 .hero-actions .btn-primary { box-shadow:none; }
 .site-footer { background:#2c3036; color:#f4f6f8; border:0; }
 .site-footer .footer-top {padding:36px 0 31px;}
-.site-footer .brand-name {color:white;}
-.site-footer .brand-unit {color:#c9d9ef;}
-.site-footer .brand-mark {background:white;border-radius:6px;}
+.site-footer .brand-wordmark-dark {width:130px;height:28px;}
+.site-footer .brand-wordmark-dark img {width:224px;mix-blend-mode:lighten;}
 .site-footer h3 {color:#fff;}
 .site-footer .footer-top p,.site-footer .footer-links a,.site-footer .footer-bottom,.site-footer .footer-bottom-links a {color:#cbd2da;}
 .site-footer .footer-links a:hover,.site-footer .footer-bottom-links a:hover {color:white;}

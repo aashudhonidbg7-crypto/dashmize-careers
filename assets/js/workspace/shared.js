@@ -38,7 +38,7 @@ function workspaceShell(role,tab,title,content){
  const navHTML=nav.map(([key,name,ic])=>`<a href="${url(key)}" class="${active===key?"active":""}" ${active===key?'aria-current="page"':''}>${icon(ic)}<span>${name}</span>${!isAdmin&&key==="notifications"&&unreadCount()?'<span class="nav-count">'+unreadCount()+'</span>':!isAdmin&&key==="applications"?'<span class="nav-count">'+MODEL.applications.length+'</span>':""}</a>`).join("");
  return `<div class="workspace" id="workspace">
   <aside id="workspace-nav" class="workspace-sidebar" aria-label="${label} navigation">
-    <a href="#home" class="brand ws-brand"><span class="brand-mark"><img src="${CONFIG.logo}" alt=""></span><span class="brand-text"><span class="brand-name">Dashmize</span><span class="brand-unit">${isAdmin?"Recruitment":"Careers"}</span></span></a>
+    <a href="#home" class="brand ws-brand" aria-label="Dashmize home"><span class="brand-wordmark"><img src="${CONFIG.wordmark}" alt="Dashmize" width="2048" height="682"></span></a>
     <p class="ws-nav-label">${isAdmin?"Recruitment":"My workspace"}</p>
     <nav class="ws-nav">${navHTML}</nav>
     <div class="ws-sidebar-foot"><div class="ws-person"><span class="avatar">${escape(initialOf(account().name))}</span><div><strong>${escape(account().name||"Account")}</strong><small>${isAdmin?"Recruiter":"Candidate"}</small></div></div><button class="ws-signout" type="button" data-signout>${icon("logout")} Sign out</button></div>
